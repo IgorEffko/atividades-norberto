@@ -28,7 +28,7 @@ function calcular_media(){
 
         //Verifica a resposta do campo S/N
 
-        continuar = resposta.value.charAt(0).toUperCase();
+        continuar = resposta.value.charAt(0).toUpperCase();
 
         //Lógica de repetição
         //Se for (S), limpamos os campos para o usuário digitar
@@ -43,7 +43,10 @@ function calcular_media(){
 
             //Damos foco no nome para a próxima digitação
             nome_aluno.focus();
-        }
+ 
+        } 
+        //O break é necessario aqui pois, em ambiente web, o (do...while) não pode pausar a CPU esperando o usuário digitar
+        
 
     document.getElementById( "media" ).innerHTML = nome_aluno + " teve a média de: " + media;
     console.log( nome_aluno );
