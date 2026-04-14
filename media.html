@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/media.css">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Nome do Aluno:</h3>
+    <input type="text" id="nome_aluno" name="nome_aluno" placeholder="ex: Ana"><br><br>
+
+    <h4>Insira a primeira nota:</h4>
+    <input type="text" id="nota1" name="nota1" placeholder="Nota 1º trimestre">
+    
+    <h4>Insira a segunda nota:</h4>
+    <input type="text" id="nota2" name="nota2" placeholder="Nota 2º trimestre">
+    
+    <h4>Insira a terceira nota:</h4>
+    <input type="text" id="nota3" name="nota3" placeholder="Nota 3º trimestre">
+    
+    <!--<h4>Insira a nota do quarto trimestre:</h4>
+    <input type="text" name="nota4" id="nota4">-->
+
+    <label for="resposta">Deseja continuar S/N</label>
+    <input type="text" id="resposta">
+
+    <button type="button" id="btn_calcular_media" onclick="calcular_media()">Calcular media</button>
+    <label for="media" id="media"></label>
+
+    <script src="js/media.js"></script>
+</body>
+</html>
